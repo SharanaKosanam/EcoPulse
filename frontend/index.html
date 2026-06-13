@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoPulse Pro Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">⚡ EcoPulse</div>
+
+        <nav>
+            <button class="nav active">Dashboard</button>
+            <button class="nav">Analytics</button>
+            <button class="nav">Buildings</button>
+            <button class="nav">Reports</button>
+
+            <button class="nav" onclick="logout()">
+    Logout
+</button>
+        </nav>
+
+        <div class="footer">
+            Smart Energy System
+        </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <h1>Energy Dashboard</h1>
+
+        <input id="search" placeholder="Search building..." />
+
+        <!-- KPI CARDS -->
+        <section id="summary"></section>
+<div class="form-box">
+
+    <h2>➕ Add Energy Record</h2>
+
+    <input type="number" id="roomId" placeholder="Room ID">
+
+    <input type="number" id="buildingId" placeholder="Building ID">
+
+    <input type="number" id="energyUsed" placeholder="Energy Used (kWh)">
+
+    <input type="date" id="logDate">
+
+    <button id="addBtn">
+        Add Record
+    </button>
+
+</div>
+        <!-- CHART -->
+        <div class="chart-box">
+            <canvas id="energyChart"></canvas>
+        </div>
+<section class="analytics">
+
+    <div class="analytics-card">
+        <h2>⚡ Avg Energy</h2>
+        <p id="avgEnergy">0</p>
+    </div>
+
+    <div class="analytics-card">
+        <h2>🏆 Best Building</h2>
+        <p id="bestBuilding">-</p>
+    </div>
+
+    <div class="analytics-card">
+        <h2>🚨 Worst Building</h2>
+        <p id="worstBuilding">-</p>
+    </div>
+
+</section>
+<div class="chart-box">
+    <h2>Monthly Energy Trend</h2>
+    <canvas id="trendChart"></canvas>
+</div>
+        <!-- DATA -->
+        <div class="alerts-box">
+    <h2>🚨 Live Alerts</h2>
+    <div id="alerts"></div>
+</div>
+
+<div class="leaderboard-box">
+    <h2>🏆 Top Energy Consumers</h2>
+    <div id="leaderboard"></div>
+</div>
+<div class="chart-box">
+    <h2>🏢 Building-wise Energy Usage</h2>
+    <canvas id="buildingChart"></canvas>
+</div>
+
+<section id="data"></section>
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="./script.js"></script>
+
+</body>
+</html>
+<<div id="buildingCards" class="building-grid"></div>

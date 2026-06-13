@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoPulse</title>
+
+    <style>
+
+    body{
+        background:#0f172a;
+        color:white;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        font-family:Arial;
+        text-align:center;
+    }
+
+    button{
+        padding:15px 40px;
+        font-size:18px;
+        background:#2563eb;
+        color:white;
+        border:none;
+        border-radius:10px;
+        cursor:pointer;
+    }
+
+    </style>
+
+</head>
+
+<body>
+
+<div>
+
+    <h1>⚡ EcoPulse</h1>
+
+    <h2>Smart Energy Monitoring System</h2>
+
+    <p>
+        Monitor energy consumption across buildings
+        and generate analytics reports.
+    </p>
+
+    <button onclick="location.href='login.html'">
+        Enter System
+    </button>
+
+</div>
+
+</body>
+</html>
